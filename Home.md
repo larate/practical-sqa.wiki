@@ -10,4 +10,5 @@ This is the best wiki to get information about Test Documentations
 
  **Test cases**
 * [Test cases](https://github.com/larate/practical-sqa/wiki/Test-Cases)
+* [Test cases from Mikhail]https://github.com/larate/practical-sqa/wiki/Test-Cases-from-Mikhail
 
