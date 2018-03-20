@@ -9,6 +9,7 @@ This is the best wiki to get information about Test Documentations
 * More to come soon.
 
  **Test cases**
+* [Test cases from Mikhail](https://github.com/larate/practical-sqa/wiki/Test-Cases-from-Mikhail)
 * [Test cases](https://github.com/larate/practical-sqa/wiki/Test-Cases)
-* [Test cases from Mikhail]https://github.com/larate/practical-sqa/wiki/Test-Cases-from-Mikhail
+
 
